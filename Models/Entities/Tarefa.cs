@@ -13,5 +13,6 @@
         // A tarefa pertence a um usuário
         public Guid UsuarioId { get; set; }
         public Usuario? Usuario { get; set; }
+        public Comentario? Comentarios { get; set; }
     }
 }

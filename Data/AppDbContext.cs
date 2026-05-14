@@ -13,6 +13,7 @@ namespace ToDoList.Data
         // Passo 2 é criar o DbContext (este arquivo) e registrar as entidades como DbSet
         public DbSet<Tarefa> Tarefas { get; set; }
         public DbSet<Usuario> Usuarios { get; set; }
+        public DbSet<Comentario> Comentarios { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
